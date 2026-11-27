@@ -1,0 +1,5 @@
+gemin api key = AIzaSyD01z45o4s3aTFMgXluI4YhW3we5ETfsMg
+
+cloudinary api key = 666178999591386
+
+cloudinary secret = DR2XkZyyhu9Oyv6BkypfQ0G6zxQ

@@ -14,6 +14,8 @@ import doctorRoutes from './routes/doctorRoutes.js';
 import aiRoutes from './routes/aiRoutes.js';
 import appointmentRoutes from './routes/appointmentRoutes.js';
 
+import socketAuthMiddleware from './middleware/socketAuthMiddleware.js';
+
 dotenv.config();
 await connectDB();
 
@@ -27,6 +29,7 @@ const io = new Server(server, {
     }
 });
 
+io.use(socketAuthMiddleware)
 initializeVideoSocket(io);
 
 app.use(express.json());

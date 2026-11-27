@@ -26,8 +26,8 @@ export const bookAppointment = async (req, res) => {
             date,
             timeSlot,
             reasonForVisit,
-            status: 'confirmed',
-            meetingLink
+            status: 'pending',
+            meetingLink:null
         });
 
         res.status(201).json({
